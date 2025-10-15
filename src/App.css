@@ -1,0 +1,212 @@
+/* Reset cơ bản */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg, #f7f9fc 0%, #ffffff 100%);
+  overflow-x: hidden;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+  margin: 0 auto;
+  height: 100%;
+  padding-bottom: 16px;
+}
+
+.main-content.fullscreen {
+  padding: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Containers chung */
+.professions-container,
+.booking-container {
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Titles */
+.professions-title,
+.booking-title {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Lists & form fields */
+.professions-list,
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 300px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Item / Field box */
+.profession-item,
+.booking-field {
+  background: #fff;
+  border: 1px solid #e0e6ef;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Labels & inputs */
+.profession-label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.experience-fields {
+  margin-top: 8px;
+}
+
+.experience-input {
+  width: 80px;
+  margin-left: 8px;
+  padding: 4px 8px;
+}
+
+/* Actions buttons container */
+.professions-actions,
+.booking-actions,
+.actions-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  gap: 12px;
+}
+
+/* Buttons chung */
+.btn-back,
+.btn-submit {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  width: 48%;
+  text-align: center;
+}
+
+.btn-back {
+  background: #e0e6ef;
+  color: #333;
+}
+
+.btn-submit {
+  background: #1976d2;
+  color: #fff;
+}
+
+.btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.slider {
+  width: 100%;
+  height: 20px;
+}
+.track {
+  top: 8px;
+  height: 4px;
+  background: #ddd;
+}
+.track.active {
+  background: #007bff;
+}
+.thumb {
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* CHAT CSS */
+.chat-bubbles {
+  font-family: 'Roboto', sans-serif;
+}
+
+.bubble {
+  padding: 10px 14px;
+  border-radius: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.bubble.me {
+  background: #1976d2;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+
+.bubble.other {
+  background: #f1f1f1;
+  color: #000;
+  margin-right: auto;
+  border-bottom-left-radius: 4px;
+}
+
+/* Responsive mobile */
+@media (max-width: 600px) {
+  .main-content { padding-left: 1px; }
+
+  .professions-container,
+  .booking-container {
+    padding: 12px;
+  }
+
+  .booking-form {
+    padding: 20px;
+    max-width: 600px;
+  }
+
+  .btn-back,
+  .btn-submit {
+    width: 100%;
+  }
+
+  .professions-actions,
+  .booking-actions,
+  .actions-container {
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+  }
+
+  .profession-item,
+  .booking-field {
+    width: 100%;
+  }
+}
